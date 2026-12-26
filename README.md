@@ -1,42 +1,67 @@
-# Хамидуллох Бахтиёров
+# Привет, я Хамидуллох 👋
 
-Делаю сайты для бизнеса по всему Узбекистану. Ниже пять проектов, все открыты онлайн.
+**Веб-разработчик.** Делаю сайты для бизнеса по всему Узбекистану: каталоги, магазины, онлайн-запись и бронирование.
 
-**Связаться:** Telegram [@baxtiyarovdev](https://t.me/baxtiyarovdev), телефон [+998 94 501 81 10](tel:+998945018110)
+Мне важно, чтобы сайтом было удобно пользоваться с телефона, на узбекском и на русском, а владелец мог сам менять товары и цены.
 
-## [Marhaba](https://marhaba-website-gamma.vercel.app/ru)
+🟢 **Беру заказы:** сайты компаний · каталоги и магазины · онлайн-запись · панели управления
 
-Магазин электроники, Бешарык. Каталог с поиском и фильтрами, корзина, заказ в один клик, панель управления товарами. Узбекский, русский, английский. Товары в каталоге сейчас демонстрационные.
+🔗 **Портфолио с картинками:** [baxtiyarovcsxgg.github.io/baxtiyarovcsxgg](https://baxtiyarovcsxgg.github.io/baxtiyarovcsxgg/)
 
-[![Marhaba: первый экран сайта](img/marhaba.webp)](https://marhaba-website-gamma.vercel.app/ru)
+---
 
-Стек: Next.js, TypeScript, Tailwind CSS, Vercel Blob
+## Что я делаю
 
-## [Xon Mebel](https://xon-mebel.vercel.app/ru)
+| | |
+|---|---|
+| 🌐 **Сайты для бизнеса** | Next.js, React, TypeScript, Tailwind CSS, несколько языков |
+| 🛒 **Каталоги и магазины** | Поиск, фильтры, корзина, панель управления товарами и ценами |
+| 📅 **Запись и бронирование** | Выбор даты и времени, формы с отправкой заявок в Telegram |
+| ✨ **Анимации** | Framer Motion, GSAP, плавная прокрутка |
 
-Мебель на заказ, Коканд. Каталог из восьми категорий и калькулятор кухни, который собирает планировку, размеры и стиль в одну заявку. Русский, узбекский.
+---
 
-[![Xon Mebel: первый экран сайта](img/xon-mebel.webp)](https://xon-mebel.vercel.app/ru)
+## Избранные работы
 
-Стек: Next.js, TypeScript, Tailwind CSS, GSAP, Lenis, Framer Motion
+**🛒 [Marhaba](https://marhaba-website-gamma.vercel.app/ru): сайт магазина электроники** · *Бешарык, открыт онлайн*\
+Каталог с поиском, фильтрами и корзиной, заказ в один клик. Товары, цены и фото меняются в панели управления. Узбекский, русский, английский. Товары в каталоге сейчас демонстрационные.\
+`Next.js` `TypeScript` `Tailwind CSS` `Vercel Blob`
 
-## [Beshariq Comfort Service](https://beshariq-comfort-service.vercel.app/ru)
+**🛋️ [Xon Mebel](https://xon-mebel.vercel.app/ru): сайт мебели на заказ** · *Коканд, открыт онлайн*\
+Каталог из восьми категорий и калькулятор кухни: планировка, размеры и стиль собираются в одну заявку, а схема меняется вместе с выбором. Русский, узбекский.\
+`Next.js` `TypeScript` `GSAP` `Lenis`
 
-Металлоизделия, Бешарык. Каталог продукции, запрос цены, панель управления ценами, товарами и фото, статистика посещений. Узбекский, русский, английский.
+**⚙️ [Beshariq Comfort Service](https://beshariq-comfort-service.vercel.app/ru): сайт производства металлоизделий** · *Бешарык, открыт онлайн*\
+Каталог ворот, котлов и оборудования с запросом цены. В панели управления можно менять товары и цены и смотреть статистику посещений. Узбекский, русский, английский.\
+`Next.js` `TypeScript` `Tailwind CSS` `Vercel Blob`
 
-[![Beshariq Comfort Service: первый экран сайта](img/beshariq.webp)](https://beshariq-comfort-service.vercel.app/ru)
+**🏨 [Hotel Garant](https://hotel-garant.vercel.app): сайт отеля** · *Коканд, открыт онлайн*\
+Выбор дат на первом экране, номера с ценами, заявка без банковской карты, дневная и ночная тема. Русский, английский, узбекский.\
+`React` `TypeScript` `Vite` `Framer Motion`
 
-Стек: Next.js, TypeScript, Tailwind CSS, Framer Motion, Vercel Blob
+**🦷 [Dentamed Kokand](https://dentamed-kokand.vercel.app): сайт стоматологии** · *Коканд, открыт онлайн*\
+Онлайн-запись с выбором услуги, врача, дня и времени. Форма защищена от спама, обработка заявок покрыта автотестами. Русский, английский, узбекский.\
+`React` `TypeScript` `Vite` `Tailwind CSS`
 
-## [Hotel Garant](https://hotel-garant.vercel.app)
+---
 
-Отель, Коканд. Выбор дат на первом экране, номера с ценами, форма заявки с отправкой в Telegram, дневная и ночная тема. Русский, английский, узбекский.
+## Технологии
 
-Стек: React, TypeScript, Tailwind CSS, Framer Motion, Vite
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-0AE448?style=flat-square&logo=gsap&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## [Dentamed Kokand](https://dentamed-kokand.vercel.app)
+---
 
-Стоматология, Коканд. Запись на приём с выбором услуги, врача, дня и времени, статус «открыто сейчас», защита от спама. Русский, английский, узбекский.
+## Контакты
 
-Стек: React, TypeScript, Tailwind CSS, Framer Motion, Vite
+Нужен сайт? Напишите или позвоните.
 
+[![Telegram](https://img.shields.io/badge/Telegram-@baxtiyarovdev-2CA5E0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/baxtiyarovdev)
+
+📞 +998 94 501 81 10
